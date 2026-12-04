@@ -1,22 +1,50 @@
-### Hi, I'm Hayden 👋
+## Hi, I'm Hayden :)
 
-**Software Engineer. Building things that matter.**
+I'm a web developer based in the North East of England. I work at [Canny Creative](https://www.canny-creative.com), a digital agency in Blyth, where I joined as a Junior in June 2025 and I'm now a Middleweight Web Developer.
 
-I'm a Web Developer at [Canny Creative](https://www.canny-creative.com), a digital agency in the North East of England, and a First Class Honours Computer Science graduate from Northumbria University. Day to day I build bespoke WordPress sites and web applications that are responsive, accessible, and easy for clients to run.
+### What I do at work
 
-**Work with:** WordPress · PHP · JavaScript · SCSS · WooCommerce · ACF<br>
-**Learning:** Next.js · TypeScript · Laravel · Docker · CI/CD with GitHub Actions
+My main job is building bespoke WordPress sites for clients, from turning the designs into a custom theme right through to launch. That usually means PHP, JavaScript, SCSS, ACF and WooCommerce. Alongside the builds, I also:
 
-### WordPress.org plugins
+- Look after live sites with updates, fixes and new features once they've launched
+- Migrate sites between hosts and handle hosting, DNS and SSL setup
+- Set up analytics and tracking with Google Analytics 4, Google Tag Manager and Search Console, plus cookie consent
+- Build integrations with third-party services, like sending form submissions into a client's CRM
+- Add structured data and technical SEO so sites show up properly in search, including Google for Jobs
+- Build multi-region sites that show different content depending on where a visitor is
+- Look after our in-house starter theme that new builds are based on
+- Help mentor newer developers and write up our development process
+
+The things I focus on most are accessibility, performance and making sites easy for clients to manage themselves after handover.
+
+### What I'm working on
+
+Outside of work I'm building a series of personal projects, each one using a different stack so I can learn things I don't get to use day to day:
+
+- **WordPress Blueprint**: a starter theme I use as the base for new WordPress builds
+- **Personal portfolio**: my own site at [haydenoneill.co.uk](https://haydenoneill.co.uk), built from the blueprint
+- **Next.js, Laravel, Python, Spring Boot and Rails apps**: coming next, one at a time
+
+I'm trying to build each one properly, with tests, CI and real deployments, rather than just getting something working locally.
+
+### My plugins
+
+I maintain three free plugins on WordPress.org:
 
 | Plugin | What it does |
-|---|---|
-| [Honeill Update Log](https://wordpress.org/plugins/honeill-update-log/) | Audit log of plugin installs, updates, activations and deletions: who, when, from/to version, and whether it worked |
-| [Honeill Media Duplicate Manager](https://wordpress.org/plugins/honeill-media-duplicate-manager/) | Finds exact and visually similar duplicate images, repoints every reference, then safely deletes the copies |
-| [Honeill Visitor Country Detection](https://wordpress.org/plugins/honeill-visitor-country-detection/) | Visitor country from IP via MaxMind GeoLite2 or Cloudflare, exposed through a filter and a REST endpoint |
+| --- | --- |
+| [Honeill Update Log](https://wordpress.org/plugins/honeill-update-log/) | Logs plugin installs, updates and deletions, including who did it and when |
+| [Honeill Media Duplicate Manager](https://wordpress.org/plugins/honeill-media-duplicate-manager/) | Finds duplicate images in the media library and removes them safely |
+| [Honeill Visitor Country Detection](https://wordpress.org/plugins/honeill-visitor-country-detection/) | Detects which country a visitor is in |
 
-### Off the keyboard
+### Background
 
-Basketball official for over five years, which turns out to be good practice for calm decisions under pressure.
+I studied Computer Science at Northumbria University and graduated with First Class Honours.
 
-[LinkedIn](https://www.linkedin.com/in/hayden-o/)
+### Outside of work
+
+I've been a basketball referee for over five years. Outside of that I'm usually watching sport.
+
+### Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/hayden-o/) · [haydenoneill.co.uk](https://haydenoneill.co.uk) · hello@haydenoneill.co.uk
