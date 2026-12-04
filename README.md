@@ -12,7 +12,8 @@ My main job is building bespoke WordPress sites for clients, from turning the de
 - Build integrations with third-party services, like sending form submissions into a client's CRM
 - Add structured data and technical SEO so sites show up properly in search, including Google for Jobs
 - Build multi-region sites that show different content depending on where a visitor is
-- Look after our in-house starter theme that new builds are based on
+- Work directly with clients to scope new features, answer questions and fix issues
+- Run accessibility and performance audits and fix what they turn up
 - Help mentor newer developers and write up our development process
 
 The things I focus on most are accessibility, performance and making sites easy for clients to manage themselves after handover.
