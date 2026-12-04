@@ -19,11 +19,13 @@ The things I focus on most are accessibility, performance and making sites easy 
 
 ### What I'm working on
 
-Outside of work I'm building a series of personal projects, each one using a different stack so I can learn things I don't get to use day to day:
+Outside of work I'm building a series of personal projects, mainly to learn things I don't get to use day to day:
 
-- **WordPress Blueprint**: a starter theme I use as the base for new WordPress builds
-- **Personal portfolio**: my own site at [haydenoneill.co.uk](https://haydenoneill.co.uk), built from the blueprint
-- **Next.js, Laravel, Python, Spring Boot and Rails apps**: coming next, one at a time
+- **My portfolio site**: a rebuild of [haydenoneill.co.uk](https://haydenoneill.co.uk) with a new brand and design
+- **My WordPress plugins**: keeping them up to date with each WordPress release and adding new features
+- **Plugin usage stats**: a small Next.js app on Vercel that shows how many sites are using my plugins, for the ones that opt in
+- **My dev setup**: a dotfiles repo that sets up my Mac from scratch with one script
+- **New apps**: next up are projects in Next.js, Laravel, Python, Spring Boot and Rails, one at a time
 
 I'm trying to build each one properly, with tests, CI and real deployments, rather than just getting something working locally.
 
