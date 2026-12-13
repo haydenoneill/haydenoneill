@@ -31,15 +31,15 @@ I'm trying to build each one properly, with tests, CI and real deployments, rath
 
 ### My plugins
 
-Free WordPress plugins I build and maintain, all open source:
+I maintain five free plugins on WordPress.org, all open source:
 
 | Plugin | What it does |
 | --- | --- |
 | [Honeill Update Log](https://wordpress.org/plugins/honeill-update-log/) | Logs plugin, theme and WordPress updates, installs and removals, including who did it and when, with email or webhook alerts |
 | [Honeill Media Duplicate Manager](https://wordpress.org/plugins/honeill-media-duplicate-manager/) | Finds duplicate and unused images in the media library and cleans them up safely, with undo |
 | [Honeill Visitor Country Detection](https://wordpress.org/plugins/honeill-visitor-country-detection/) | Detects which country a visitor is in on the site's own server, for regional content and compliance rules |
-| [Honeill Visitor City Detection](https://github.com/haydenoneill/honeill-visitor-city-detection) | Adds city, region and postcode to Visitor Country Detection, with location blocks that work with page caching (awaiting WordPress.org review) |
-| [Honeill QR Codes](https://github.com/haydenoneill/honeill-qr-codes) | Makes branded QR codes on your own site, test-scanned before you print, with optional scan counts (coming to WordPress.org soon) |
+| [Honeill Visitor City Detection](https://wordpress.org/plugins/honeill-visitor-city-detection/) | Adds city, region and postcode to Visitor Country Detection, with location blocks that work with page caching |
+| [Honeill QR Codes](https://wordpress.org/plugins/honeill-qr-codes/) | Makes branded QR codes on your own site, test-scanned before you print, with optional scan counts |
 
 ### Background
 
