@@ -23,7 +23,7 @@ Outside of work I'm building a series of personal projects, mainly to learn thin
 
 - **A site migration plugin** (my main project right now): [Honeill Site Migration](https://github.com/haydenoneill/honeill-site-migration) pushes, pulls, exports and imports whole WordPress sites, or just the parts you choose, between local, staging and live. It's free throughout and built around safety: signed and encrypted transfers, nothing half-written, a backup and one-click rollback, honest progress, and merging a client's live changes with work on staging. The requirements, threat model and architecture are done; the build is next
 - **A reporting platform** (next, after the migration plugin): a web app that connects GA4, Search Console, a website, Productive, Asana and more, and turns their data into well-designed PDF reports
-- **My portfolio site**: a rebuild of [haydenoneill.co.uk](https://haydenoneill.co.uk) with a new brand and design, paused until the migration plugin and the reporting platform are done
+- **My portfolio site**: a rebuild of haydenoneill.co.uk with a new brand and design, paused until the migration plugin and the reporting platform are done
 - **My WordPress plugins**: keeping them up to date with each WordPress release and adding new features
 - **Plugin usage stats**: a small Next.js app on Vercel that shows how many sites are using my plugins, for the ones that opt in
 - **My dev setup**: a dotfiles repo that sets up my Mac from scratch with one script
@@ -40,7 +40,7 @@ I maintain seven free plugins on WordPress.org, all open source:
 | [Honeill Update Log](https://wordpress.org/plugins/honeill-update-log/) | Logs plugin, theme and WordPress updates, installs and removals, including who did it and when, with email or webhook alerts |
 | [Honeill Media Duplicate Manager](https://wordpress.org/plugins/honeill-media-duplicate-manager/) | Finds duplicate and unused images in the media library and cleans them up safely, with undo |
 | [Honeill Media Duplicate Guard](https://wordpress.org/plugins/honeill-media-duplicate-guard/) | Checks every image before it's uploaded and offers the one already in the media library, so duplicates never get in |
-| [Honeill Visitor Country Detection](https://wordpress.org/plugins/honeill-visitor-country-detection/) | Detects which country a visitor is in on the site's own server, for regional content and compliance rules |
+| [Honeill Visitor Country Detection](https://wordpress.org/plugins/honeill-visitor-country-detection/) | Detects which country a visitor is in on the site's own server, for regional content |
 | [Honeill Visitor City Detection](https://wordpress.org/plugins/honeill-visitor-city-detection/) | Adds city, region and postcode to Visitor Country Detection, with location blocks that work with page caching |
 | [Honeill QR Codes](https://wordpress.org/plugins/honeill-qr-codes/) | Makes branded QR codes on your own site, test-scanned before you print, with optional scan counts |
 | [Honeill Site Migration](https://wordpress.org/plugins/honeill-site-migration/) | Pushes, pulls, exports and imports whole WordPress sites or just the parts you choose, with signed transfers, backups, one-click rollback and honest progress |
@@ -55,4 +55,4 @@ I've been a basketball referee for over five years. Outside of that I'm usually 
 
 ### Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/hayden-o/) · [haydenoneill.co.uk](https://haydenoneill.co.uk) · hello@haydenoneill.co.uk
+[LinkedIn](https://www.linkedin.com/in/hayden-o/) · hello@haydenoneill.co.uk
