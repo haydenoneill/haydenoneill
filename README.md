@@ -26,6 +26,7 @@ Outside of work I'm building a series of personal projects, mainly to learn thin
 - **My portfolio site**: a rebuild of haydenoneill.co.uk with a new brand and design, paused until the migration plugin and the reporting platform are done
 - **My WordPress plugins**: keeping them up to date with each WordPress release and adding new features
 - **Plugin usage stats**: a small Next.js app on Vercel that shows how many sites are using my plugins, for the ones that opt in
+- **A homelab** (in planning, alongside the migration plugin): a Raspberry Pi as a small, secure, always-on Linux server at home
 - **My dev setup**: a dotfiles repo that sets up my Mac from scratch with one script
 - **New apps**: next up are projects in Next.js, Laravel, Python, Spring Boot and Rails, one at a time
 
