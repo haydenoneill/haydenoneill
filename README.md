@@ -42,7 +42,8 @@ I use Claude Code and ChatGPT along the way, as assistants rather than to do the
 I take on one main project at a time and try to build it properly, with tests, CI and real deployments, rather than just getting something working locally.
 
 - **Now: a WordPress site migration plugin.** It will push, pull, export and import whole sites, or just the parts you choose, between local, staging and live. It's built around safety: signed and encrypted transfers, a backup and one-click rollback, and merging a client's live changes with work on staging. The requirements, threat model and architecture are done and the build is next. It will be free throughout, and the code goes public with the first release
-- **Next: a reporting platform.** A web app that connects GA4, Search Console, Productive, Asana and more, and turns their data into well-designed PDF reports
+- **Next: a small WordPress plugin for scheduled tasks.** WordPress only starts them when somebody visits, so on a quiet site posts, emails and updates go out late. It will hand them to the server's own cron, and check that they run
+- **Then: a reporting platform.** A web app that connects GA4, Search Console, Productive, Asana and more, and turns their data into well-designed PDF reports
 - **After that:** a rebuild of my portfolio site, then apps in Next.js, Laravel, Python, Spring Boot and Rails, one at a time
 - **Alongside:** a homelab on a Raspberry Pi (in planning), a [site for my plugins](https://plugin-telemetry.haydenoneill.co.uk/) that also counts how many sites use them, for the ones that opt in, and a dotfiles repo that sets up my Mac from scratch with one script
 
