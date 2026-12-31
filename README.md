@@ -53,7 +53,7 @@ I maintain six free plugins on WordPress.org, all open source:
 | Plugin | What it does |
 | --- | --- |
 | [HONeill Media Duplicate Manager](https://wordpress.org/plugins/honeill-media-duplicate-manager/) | Finds duplicate and unused images in the media library and cleans them up safely, with undo |
-| [HONeill Media Duplicate Guard](https://wordpress.org/plugins/honeill-media-duplicate-guard/) | Checks every image before it's uploaded and offers the one already in the media library, so duplicates never get in |
+| [HONeill Media Duplicate Guard](https://wordpress.org/plugins/honeill-media-duplicate-guard/) | Checks each image you upload and offers the one already in the media library, so duplicates don't build up |
 | [HONeill Update Log](https://wordpress.org/plugins/honeill-update-log/) | Logs plugin, theme and WordPress updates, installs and removals, including who did it and when, with email or webhook alerts |
 | [HONeill Visitor Country Detection](https://wordpress.org/plugins/honeill-visitor-country-detection/) | Detects which country a visitor is in on the site's own server, for regional content |
 | [HONeill Visitor City Detection](https://wordpress.org/plugins/honeill-visitor-city-detection/) | Adds city, region and postcode to Visitor Country Detection, with location blocks that work with page caching |
